@@ -1,10 +1,13 @@
+### 1.7.3
+- Add link to [infoportal](https://github.com/diolive/cache/wiki)
+
 ### 1.7.2
 - Disable manual resize of purchase 'Comment' field
 - Add 'Total' chart
 - Improved localization
 
 ### 1.7.1
-- Charts for monthly and weekly spendings
+- Charts for monthly and weekly spending
 
 ## 1.7
 - Replace unified global categories with local copies for every user
