@@ -1,3 +1,8 @@
+### 1.7.4
+- UI fixes
+- Fix pluralization for Russian
+- Increase session duration up to 24 hours
+
 ### 1.7.3
 - Add link to [infoportal](https://github.com/diolive/cache/wiki)
 
