@@ -2,6 +2,7 @@
 - UI fixes
 - Fix pluralization for Russian
 - Increase session duration up to 24 hours
+- **Application was moved on paid tier with original URL without redirects**
 
 ### 1.7.3
 - Add link to [infoportal](https://github.com/diolive/cache/wiki)
