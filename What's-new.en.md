@@ -2,6 +2,7 @@
 - UI fixes
 - Fix pluralization for Russian
 - Increase session duration up to 24 hours
+- Replace link to infoportal with "What's new"
 - **Application was moved on paid tier with original URL without redirects**
 
 ### 1.7.3
