@@ -1,3 +1,6 @@
+### 1.7.6
+- Hierarchical categories
+
 ### 1.7.5
 - Replace link to infoportal with "What's new"
 - Add monthly stat chart
