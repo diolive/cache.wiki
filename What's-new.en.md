@@ -1,3 +1,6 @@
+### 1.7.7
+- Monthly stat chart now shows root categories only
+
 ### 1.7.6
 - Hierarchical categories
 
