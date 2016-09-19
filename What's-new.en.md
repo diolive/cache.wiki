@@ -1,3 +1,6 @@
+### 1.7.8
+- Add typeahead plugin for purchase name
+
 ### 1.7.7
 - Monthly stat chart now shows root categories only
 
