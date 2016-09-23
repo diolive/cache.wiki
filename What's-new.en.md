@@ -1,3 +1,6 @@
+### 1.7.9
+- Categories dropdown is divided by parent categories (first level of children only).
+
 ### 1.7.8
 - Add typeahead plugin for purchase name
 
