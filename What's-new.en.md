@@ -1,3 +1,6 @@
+### 1.7.10
+- "Save and add one more" button on "Add purchase" page
+
 ### 1.7.9
 - Categories dropdown is divided by parent categories (first level of children only).
 
