@@ -1,3 +1,6 @@
+### 1.7.11
+- Migration on a new version of framework. No functional updates
+
 ### 1.7.10
 - "Save and add one more" button on "Add purchase" page
 
