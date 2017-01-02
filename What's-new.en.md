@@ -1,3 +1,6 @@
+### 1.7.12
+- Purchases list filtering
+
 ### 1.7.11
 - Migration on a new version of framework. No functional updates
 
