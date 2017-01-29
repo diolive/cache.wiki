@@ -1,3 +1,6 @@
+### 1.7.13
+- Auto choose of category after choosing the purchase name from dropdown list
+
 ### 1.7.12
 - Purchases list filtering
 
